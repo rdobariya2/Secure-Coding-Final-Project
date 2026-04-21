@@ -4,7 +4,6 @@ import os
 
 app = Flask(__name__)
 
-
 app.secret_key = "12345"
 
 
@@ -48,4 +47,4 @@ def config():
 
 
 if __name__ == '__main__':
-    app.run(debug=True) 
+    app.run(debug=True)
